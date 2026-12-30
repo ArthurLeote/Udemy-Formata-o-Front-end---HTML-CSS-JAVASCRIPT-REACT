@@ -15,6 +15,20 @@ Até o momento, as tecnologias aplicadas no repositório incluem:
 *  **JavaScript**
 *  **React**
 
+## Estrutura do Repositório
+
+Cada módulo do curso tem sua própria pasta, numerada na ordem em que foi estudado. Para revisar um assunto, abra o `index.html` da pasta correspondente.
+
+| Pasta | Conteúdo |
+|---|---|
+| `01-introducao/` | Primeira página HTML |
+| `02-html-fundamentos/` | Tags, atributos, links, imagens, listas, tabelas e divs |
+| `03-css-fundamentos/` | Formas de aplicar CSS (inline, interno e externo) e ordem de prioridade |
+| `04-projeto-tributo-sade/` | Projeto 1: página tributo à banda Sade (com `css/` e `img/`) |
+| `05-formularios/` | Formulários: inputs, select, textarea, fieldset e datalist |
+| `testes/01-atividade-html/` | Atividade prática de HTML |
+| `testes/02-css-ferramentas/` | Seletores, cores, box model, posicionamento e z-index |
+
 ## Autor
 
 **Arthur Leote Paz**

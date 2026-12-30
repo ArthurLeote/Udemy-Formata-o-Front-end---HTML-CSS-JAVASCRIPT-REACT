@@ -1,4 +1,5 @@
 
+/* Tags básicas: cor de h1, h2, h3 e p */
 h1{
       color: rgb(0, 0, 0);
 }
@@ -245,17 +246,20 @@ margin:10px;
 }
 
 /*Margens*/
+/* Margem em todos os lados (20px) */
 .margin1{
       color: rgb(0, 0, 0);
       background-color: rgb(252, 30, 30);
       margin: 20px;
 }
+/* Margem só no topo (margin-top), com padding */
 .margin2{
        color: rgb(0, 0, 0);
       background-color: rgb(255, 230, 0);
       margin-top: 100px;
       padding: 30px;
 }
+/* Margens definidas lado a lado (cada lado separado) */
 .margin-shorthand{ 
       color: rgb(0, 0, 0);
       background-color: rgb(255, 230, 0);
@@ -386,6 +390,7 @@ margin:10px;
 .thin{
       font-weight: 100;
 }
+/* ATENÇÃO: .bold já foi definido acima; esta regra sobrescreve o font-weight */
 .bold{
       font-weight: 500;
 }
@@ -443,6 +448,7 @@ margin:10px;
       width: 100px;
 }
 /*Position com Relative*/
+/* Exemplo extra de position relative (não é usado no HTML) */
 .position-relative2{
       position: relative;
       color: rgb(249, 247, 247);
@@ -456,6 +462,7 @@ margin:10px;
 
 /*Position Relative com Absolute */
 
+/* Container de 300x300 com position absolute: pai dos quadrados vermelho e azul */
 .relative-container{
     width: 300px;
     height: 300px;      
@@ -465,6 +472,7 @@ margin:10px;
     background-color: rgb(159, 157, 157);
 }
 
+/* Quadrados posicionados em relação ao container */
 .absolute1, .absolute2{
     position: absolute;
     top: 1px;
@@ -498,6 +506,7 @@ margin:10px;
       background-color: rgb(185, 171, 171);
 }
 
+/* Position Sticky: fica grudado no topo (top: 10px) ao rolar a página */
 .sticky{
       position: sticky;
       top: 10px;
@@ -510,6 +519,7 @@ margin:10px;
 } 
 
 /*Z-index*/
+/* Container do exemplo de z-index */
 .relative-container1{
  width: 300px;
     height: 300px;      
@@ -519,6 +529,7 @@ margin:10px;
     background-color: rgb(159, 157, 157);
 }
 
+/* Quadrados do exemplo de z-index (o de maior número fica por cima) */
 .absolute3, .absolute4, .absolute5{
    width: 100px;
    height: 100px;

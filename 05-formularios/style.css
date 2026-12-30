@@ -1,0 +1,15 @@
+/* Espaço no fim da página para o conteúdo não ficar colado na borda */
+body{
+    padding-bottom: 500px;
+}
+
+/* Espaçamento entre os blocos div */
+div{
+margin-bottom: 10px;
+}
+
+/* Faz inputs e labels ocuparem a linha inteira dentro das divs */
+div input, 
+div label{
+    display: block;
+}

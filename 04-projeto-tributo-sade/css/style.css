@@ -1,12 +1,15 @@
+/* Estilos gerais da página (fonte, fundo cinza e cor do texto) */
 html {
       font-family:Helvetica;
       background-color: #ddd;
-      color: #333;
+      color: #000000;
 }
-.p{    background-color:#ddd ;
+/* Parágrafo com fundo vermelho (classe .p) */
+.p{    background-color:#fa0505f8 ;
       font-size: 30px;
       font-family: Helvetica;
 }
+/* Caixa branca central que envolve todo o conteúdo */
 .container {
       max-width: 950px;
       background-color: #fff;
@@ -14,38 +17,46 @@ html {
       margin:30px auto;
       padding:20px 50px;
 }
+/* Texto em negrito */
 .bold {
       font-weight: bold;
 }
+/* Cabeçalho centralizado */
 .header {
       text-align: center;    
 }
+/* Parágrafo principal em itálico */
 .main-paragrafo {
      font-style: italic;
 }
+/* Imagem de destaque: responsiva e centralizada */
 .imagem-albuns img{
     max-width: 100%; 
     height: auto; 
     display: block;
     margin: 0 auto;
 }
+/* Legenda da imagem de destaque */
 .imagem-albuns figcaption {
     margin-top: 15px;
     font-size: 14px;
     line-height: 1.5;
 }
+/* Imagem da banda: responsiva e centralizada */
 .imagem-banda1 img{
     max-width: 100%; 
     height: auto; 
     display: block;
     margin: 0 auto;
 }
+/* Imagem do primeiro show: responsiva e centralizada */
 .imagem-primeiroshow img{
     max-width: 100%; 
     height: auto; 
     display: block;
     margin: 0 auto;
 }
+/* Bloco da biografia, com linhas separadoras em cima e embaixo */
 .biografia {
       text-align: center;
       margin-top:10px;
@@ -53,15 +64,18 @@ html {
       border-top: 1px solid #ddd;
       border-bottom: 1px solid #ddd;
 }
+/* Figuras centralizadas com espaço acima */
 .figure{
       margin-top: 30px;
       text-align: center;
 }
+/* Seção de membros da banda */
 .membros{
       text-align:justify;
       margin-top: 20px;
       padding: 15px;
 }
+/* Seção de curiosidades */
 .curiosidadeconteiners{
       text-align:justify;
       margin-top: 25px 0;
@@ -69,6 +83,7 @@ html {
       border-top: 1px solid #ddd;
       border-bottom: 1px solid #ddd;
 }
+/* Caixas de citação (classe compartilhada pelos dois blocos) */
 .citacao2-containers,
 .citacao1-containers{
       text-align: left;
@@ -78,6 +93,7 @@ html {
      border-top: 1px solid #ddd;
      border-bottom: 1px solid #ddd;
 }
+/* Seção "Mais informações" com os links */
 .maisinfo-containers{
       text-align:center;
       margin-top: 25px 0;
