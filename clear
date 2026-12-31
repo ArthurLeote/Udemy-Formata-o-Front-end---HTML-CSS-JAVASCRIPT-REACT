@@ -1,0 +1,24 @@
+ {1_INTRO => 01-introducao}/index.html              |   1 [32m+[m
+ {2_HTML => 02-html-fundamentos/img}/mar.jpg        | Bin
+ {2_HTML => 02-html-fundamentos}/index.html         |   3 [32m+++[m
+ {3_CSS => 03-css-fundamentos}/index.html           |   2 [32m++[m
+ {3_CSS => 03-css-fundamentos}/lists.css            |   1 [32m+[m
+ {3_CSS => 03-css-fundamentos}/styles.css           |   0
+ .../css/style.css                                  |  20 [32m++++++++++++++++++[m[31m--[m
+ .../img/albuns.jpeg                                | Bin
+ .../img/banda1.webp                                | Bin
+ .../img/diamondLife.webp                           | Bin
+ .../img/primeiroshow.webp                          | Bin
+ .../img/promisse.webp                              | Bin
+ .../img/smoothoperator.webp                        | Bin
+ .../index.html                                     |  13 [32m++++++++++++[m[31m-[m
+ {5_FORMS => 05-formularios}/index.html             |   2 [32m++[m
+ 05-formularios/style.css                           |  15 [32m+++++++++++++++[m
+ 5_FORMS/style.css                                  |  12 [31m------------[m
+ README.md                                          |  14 [32m++++++++++++++[m
+ .../01-atividade-html}/img/jack.jpg                | Bin
+ .../01-atividade-html/index.html                   |   4 [32m++++[m
+ .../02-css-ferramentas}/img/mar.jpg                | Bin
+ .../02-css-ferramentas/index.html                  |   2 [32m++[m
+ .../02-css-ferramentas}/titles.css                 |  11 [32m+++++++++++[m
+ 23 files changed, 85 insertions(+), 15 deletions(-)
